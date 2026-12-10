@@ -206,7 +206,8 @@
     ],
     "articles": [
       "geo-friendly-website-optimization",
-      "chatgpt-website-operations-manual"
+      "chatgpt-website-operations-manual",
+      "website-ai-operations-workflow"
     ],
     "inputs": "文章草稿或正式URL、目标读者/业务任务、当前事实与公开边界、相关页面和现有网站规范。发布后补充实际页面、测试/部署与搜索通知记录、归档和效果数据。先说明实际读取范围与阶段；可推导的修改建议直接给草案，需要业务确认的字段保留待核。",
     "rules": [
