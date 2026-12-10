@@ -270,6 +270,7 @@ metadata:
 
 - https://www.shichengup.com/insights/blog/geo-friendly-website-optimization/
 - https://www.shichengup.com/insights/blog/chatgpt-website-operations-manual/
+- https://www.shichengup.com/insights/blog/website-ai-operations-workflow/
 - https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 - https://developers.google.com/search/docs/crawling-indexing/links-crawlable
 - https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
